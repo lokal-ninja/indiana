@@ -1,6 +1,6 @@
 ---
-title: LaPorte
+title: Laporte
 url: /laporte/
-latitude: 41.688
-longitude: -86.858
+latitude: 41.618
+longitude: -86.706
 ---
